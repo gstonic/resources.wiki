@@ -2,6 +2,9 @@
 
 **A collection of awesome lists for hackers, pentesters & security researchers.**
 
+from - 
+https://github.com/vitalysim/Awesome-Hacking-Resources/blob/master/tools.md
+
 A curated list of awesome Hacking Tools. Your contributions are always welcome !
 
 ### Awesome Repositories
